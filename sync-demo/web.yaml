@@ -6,6 +6,7 @@ metadata:
     argocd.argoproj.io/sync-wave: "1"
 spec:
   replicas: 1
+  progressDeadlineSeconds: 20
   selector:
     matchLabels:
       app: web
@@ -19,3 +20,8 @@ spec:
           image: nginx:1.28-alpine
           ports:
             - containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /does-not-exist
+              port: 80
+            periodSeconds: 5
