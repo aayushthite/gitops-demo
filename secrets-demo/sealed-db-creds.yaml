@@ -1,0 +1,13 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: db-creds
+  namespace: secrets-demo
+spec:
+  encryptedData:
+    password: AgBPmk1MP9OfqCrXffecmsQCzUe8y6TRMCzmH/GaOgF+xQWdhuAKZcKLBuKLIVNDhqIqNWYM1Y1RfaonhM9r/zKAeb8CEgTgfDSTgAW+ylqDJN+ePyYGFNYbkz3L2S0csH8THrzE6aG3f5dWzl9XxQZLAyc8SwHCWav6B55e+lW9nvvA37/ltMRMsy0+qxK1UgjvTf7f9D1wSN8tmrHuEi/Y3h5AWXNQDgX12ZR7Qnotm/qjZi4Idu5LnkNFwQ2CVaVLuAsdFUh8HEDm3NzsVkflrVhD/jvAqUeGFSHC1uiIXA94vC7e6A62+xtfVd7sMftSQsdgyqY27+Npml/b2prZXh3COy8u5a1RFsdKGx/1GWFmRnL6P4CCc703DkXOo1h8vLZr9sC/Lf73qw479YppU74fPMGg4XgvD3i6i3mOxdVWkbjIk/BSJNaY8VcAXZ4gWH21sgpjhTG/tKrcwo6TBOAkxGGm3fNFNludIpfY664qsAuXoZ5taLtuLfPx8HfC9epRwqltlmAmJR5h3pt+UKDRogXck7Ygc0i4eg9v0mFHmQixYNzVpnkdTbANoal2/OzRb4ZSKHlMBrOAI6SPoQiO2/691HI/3yZpGpXkeqD0OkEFCZNpQ1nXgLDCvEgzNPqBdEIMg5jJtrRkbqwACt+KbZ3ieNELayhs3HHMRnZo8glqfZfvAX24gBFt1KfDeogJvFonC2LhXyIG
+  template:
+    metadata:
+      name: db-creds
+      namespace: secrets-demo
