@@ -1,0 +1,6 @@
+resources:
+  - ../../base
+images:
+  - name: demo-app
+    newName: ghcr.io/aayushthite/demo-app
+    newTag: "initial"
