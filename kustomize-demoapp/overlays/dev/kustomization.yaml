@@ -3,4 +3,4 @@ resources:
 images:
   - name: demo-app
     newName: ghcr.io/aayushthite/demo-app
-    newTag: "295860e"
+    newTag: "2c781d1"
